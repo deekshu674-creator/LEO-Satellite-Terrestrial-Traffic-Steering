@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version."
+title: "LEO-Satellite-Terrestrial-Traffic-Steering: Reliability-Aware Predictive Handover and Joint Resource Allocation in Hybrid NTN"
+type: software
+authors:
+  - family-names: "Deekshit"
+    given-names: "M Sai"
+    email: "deekshu674@gmail.com"
+    affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0009-6354-6872"
+repository-code: "https://github.com/m-sai-deekshit/LEO-Satellite-Terrestrial-Traffic-Steering"
+url: "https://github.com/m-sai-deekshit/LEO-Satellite-Terrestrial-Traffic-Steering"
+abstract: >-
+  Zero-toolbox MATLAB R2022b+ simulation framework for integrated Ka-band LEO
+  satellite and terrestrial non-terrestrial networks (NTN), modeling slant-range
+  link budgets, elevation visibility masking, mixed CBR/Poisson queue dynamics,
+  and an O(U(B+S)) uncertainty-penalized 1-step predictive MPC traffic-steering
+  and queue-weighted bandwidth allocation controller.
+keywords: ["LEO satellite", "non-terrestrial networks", "MATLAB", "traffic steering", "resource allocation", "predictive control"]
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
