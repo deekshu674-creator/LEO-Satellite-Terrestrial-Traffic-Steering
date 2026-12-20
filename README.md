@@ -33,7 +33,7 @@ run_baseline_comparison
 
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
-- **APA:** Deekshit, M. S. (2026). *LEO-Satellite-Terrestrial-Traffic-Steering* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/LEO-Satellite-Terrestrial-Traffic-Steering (ORCID: https://orcid.org/0009-0009-6354-6872)
+- **APA:** Deekshit, M. S. (2026). *LEO-Satellite-Terrestrial-Traffic-Steering* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/LEO-Satellite-Terrestrial-Traffic-Steering (ORCID: https://orcid.org/0009-0009-6354-6872)
 - **BibTeX:**
 ```bibtex
 @software{Deekshit2026_HybridSTIN,
@@ -41,7 +41,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{LEO-Satellite-Terrestrial-Traffic-Steering}},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/LEO-Satellite-Terrestrial-Traffic-Steering},
+  url     = {https://github.com/deekshu674-creator/LEO-Satellite-Terrestrial-Traffic-Steering},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }
