@@ -1,0 +1,6 @@
+*.asv
+*.mex*
+*.mat
+.DS_Store
+*.pdf
+*.docx
