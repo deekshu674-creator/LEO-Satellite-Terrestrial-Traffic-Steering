@@ -18,5 +18,6 @@ abstract: >-
   and queue-weighted bandwidth allocation controller.
 keywords: ["LEO satellite", "non-terrestrial networks", "MATLAB", "traffic steering", "resource allocation", "predictive control"]
 license: MIT
+doi: "10.5281/zenodo.25559834"
 version: "1.0.1"
 date-released: "2026-12-23"

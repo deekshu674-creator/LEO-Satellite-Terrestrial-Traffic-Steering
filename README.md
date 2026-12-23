@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MATLAB R2022b+](https://img.shields.io/badge/MATLAB-R2022b%2B-0076A8.svg)](config/simulation_config.m)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559834.svg)](https://doi.org/10.5281/zenodo.25559834)
 
 An interdisciplinary space-communications simulation framework evaluating reliability-aware predictive traffic steering and queue-weighted bandwidth allocation in integrated 600 km LEO satellite (20 GHz Ka-band) + terrestrial macro-cell (2 GHz) networks. Zero external MATLAB toolboxes required.
 
