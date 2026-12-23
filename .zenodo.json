@@ -1,9 +1,9 @@
 {
   "title": "LEO-Satellite-Terrestrial-Traffic-Steering: Reliability-Aware Predictive Handover and Joint Resource Allocation in Hybrid NTN",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-12-14",
-  "license": "MIT",
+  "version": "1.0.1",
+  "publication_date": "2026-12-23",
+  "license": "mit",
   "description": "Zero-toolbox MATLAB R2022b+ simulation framework for Ka-band LEO satellite and terrestrial hybrid NTN link budgets, queue dynamics, and predictive MPC handover and bandwidth allocation.",
   "creators": [
     {
@@ -12,5 +12,11 @@
       "orcid": "0009-0009-6354-6872"
     }
   ],
-  "keywords": ["LEO satellite", "non-terrestrial networks", "MATLAB", "traffic steering", "predictive control"]
+  "keywords": [
+    "LEO satellite",
+    "non-terrestrial networks",
+    "MATLAB",
+    "traffic steering",
+    "predictive control"
+  ]
 }
